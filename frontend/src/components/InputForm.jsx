@@ -78,8 +78,8 @@ export default function InputForm({ onGenerate }) {
           Powered by Groq · llama-3.3-70b
         </div>
         <h1 className="text-5xl font-black tracking-tight mb-3">
-          <span className="animate-shimmer">AI Resume</span>
-          <span className="text-white"> Maker</span>
+          <span className="animate-shimmer">Portfolio & Resume</span>
+          <span className="text-white"> Builder</span>
         </h1>
         <p className="text-gray-400 text-base max-w-md mx-auto">
           Paste your rough details. We'll polish them into a stunning resume and portfolio — in seconds.
