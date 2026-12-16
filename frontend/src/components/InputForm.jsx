@@ -75,14 +75,14 @@ export default function InputForm({ onGenerate }) {
       <div className="text-center mb-10 animate-fade-up">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-xs text-violet-300 font-medium mb-5 border border-violet-500/20">
           <span className="w-1.5 h-1.5 rounded-full bg-violet-400 animate-pulse"></span>
-          Powered by Groq · llama-3.3-70b
+          {/* Powered by Groq · llama-3.3-70b */}
         </div>
         <h1 className="text-5xl font-black tracking-tight mb-3">
           <span className="animate-shimmer">Portfolio & Resume</span>
           <span className="text-white"> Builder</span>
         </h1>
         <p className="text-gray-400 text-base max-w-md mx-auto">
-          Paste your rough details. We'll polish them into a stunning resume and portfolio — in seconds.
+          Share your experience, skills, and achievements. We'll turn them into a polished resume and portfolio.
         </p>
       </div>
 
